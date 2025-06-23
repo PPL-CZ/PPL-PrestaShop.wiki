@@ -1,1 +1,1 @@
-[Uživatelská dokumentace]
+[Uživatelská dokumentace](https://github.com/PPL-CZ/PPL-PrestaShop/wiki/U%C5%BEivatelsk%C3%A1-dokumentace)
