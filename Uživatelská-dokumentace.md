@@ -72,8 +72,7 @@ Po uložení údajů budete informováni, zda jsou správné a funkční.
 Údaje budou následně vloženy do nastavení etikety.  
 Chybějící údaje budou oznámeny.
 
-![image](https://github.com/user-attachments/assets/edea299c-ee8b-4eb7-bd9b-b58b13d0aa4b)
-
+<img width="989" height="721" alt="image" src="https://github.com/user-attachments/assets/84055531-cfa3-45aa-a89e-b0c4f32e5e8d" />
 
 ---
 
